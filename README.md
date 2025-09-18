@@ -1,4 +1,4 @@
-# pyTHiA-CNA.py:Python Toolkit for informed Copy Number Annotation - Copy Number Annotation Tool
+# pyTHiA-CNA.py: Python Toolkit for informed Copy Number Annotation
 
 A Python tool for annotating copy number segments with gene information from GTF files. This tool identifies genes that overlap with copy number segments and categorizes the overlap type.
 
