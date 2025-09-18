@@ -1,0 +1,5 @@
+# Copy Number Annotation Tool Dependencies
+# Licensed under GPL v3.0
+
+pandas>=1.3.0
+pathlib2>=2.3.0;python_version<"3.4"
