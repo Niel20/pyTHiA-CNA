@@ -53,7 +53,7 @@ python copy_number_annotation.py -s segments.txt -g annotation.gtf -o output.txt
 - `-s, --segfile`: Path to copy number segments file (required)
 - `-g, --gtffile`: Path to GTF annotation file (required)  
 - `-o, --output`: Path to output file (required)
-- `-f, --flag`: Include uncovered genes in output (T/F, default: T)
+- `-f, --flag`: Include uncovered genes in output (T/F, default: F)
 
 ### Examples
 
