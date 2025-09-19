@@ -137,6 +137,13 @@ This project is licensed under the GNU General Public License v3.0 - see the [LI
 - Improved error handling and logging
 - Enhanced command line interface
 - Better documentation and code structure
+- 
+
+## Contributors
+
+- **divinewilson** ([@divinewilson](https://github.com/divinewilson)) - Main developer and maintainer
+
+Want to contribute? Check out our [contribution guidelines](CONTRIBUTING.md)!
 
 
 ## Support
