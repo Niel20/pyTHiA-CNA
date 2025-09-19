@@ -141,7 +141,7 @@ This project is licensed under the GNU General Public License v3.0 - see the [LI
 
 ## Contributors
 
-- **divinewilson** ([@divinewilson](https://github.com/divinewilson)) - Main developer and maintainer
+- **divinewilson** ([@divinewilson](https://github.com/divinewilson)) - Key developer and maintainer
 
 Want to contribute? Check out our [contribution guidelines](CONTRIBUTING.md)!
 
