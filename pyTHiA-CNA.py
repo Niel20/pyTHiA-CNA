@@ -99,7 +99,7 @@ Examples:
 
 
 def validate_files(segfile, gtffile):
-    """Validate that input files exist."""
+    ###Validate that input files exist
     for filepath in [segfile, gtffile]:
         if not Path(filepath).exists():
             raise FileNotFoundError(f"Input file not found: {filepath}")
@@ -275,7 +275,7 @@ def annotate_genes_with_segments(genes_df, segments_df, include_uncovered=False)
 
 
 def create_annotation_record(gene, segment, overlap):
-    """Create annotation record for gene-segment overlap."""
+    ###Create annotation record for gene-segment overlap.
     # Determine coverage type
     if overlap == 1.0:
         coverage_type = 'fcov'  # full coverage
@@ -311,7 +311,7 @@ def create_annotation_record(gene, segment, overlap):
 
 
 def create_uncovered_record(gene):
-    """Create record for uncovered gene."""
+    ###Create record for uncovered gene.
     return {
         'seqname': gene['seqname'],
         'source': gene['source'],
@@ -330,7 +330,7 @@ def create_uncovered_record(gene):
 
 
 def save_results(results_df, output_file):
-    """Save results to output file."""
+    ###Save results to output file.
     try:
         results_df.to_csv(output_file, sep='\t', index=False, header=False)
         logger.info(f"Results saved to {output_file}")
@@ -352,7 +352,7 @@ def save_results(results_df, output_file):
 
 
 def main():
-    """Main function."""
+    ###Main function.
     try:
         # Parse arguments
         args = parse_arguments()
