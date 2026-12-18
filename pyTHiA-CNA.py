@@ -28,7 +28,7 @@ Usage:
 Authors:
         Navonil De Sarkar¹²³ <ndesarkar@mcw.edu, navonil.de@gmail.com> (Algorithm Design)
         Bindita Chaudhuri² <bindita91@gmail.com> (Founding Developer)
-        Divin Wilson¹ <divwilson@mcw.edu> (Current & Lead Developer)
+        Divin Wilson¹ <divinewilson069@mcw.edu> (Current & Lead Developer)
     
 Affiliations:
         ¹Medical college of Wisconsin, milwaukee, WI
